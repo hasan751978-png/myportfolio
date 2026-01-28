@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --bg-color: #1f242d;
+    --second-bg-color: #323946;
+    --text-color: #fff;
+    /* درجة اللون الوردي الفاتح والمتوهج */
+    --main-color: #ff6ac1; 
+}body {
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+.header {
+    position: fixed;
+    top: 0; right: 0; width: 100%;
+    padding: 20px 10%;
+    background: var(--bg-color);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 100;
+}
+
+.logo { font-size: 25px; color: var(--text-color); font-weight: 600; }
+.logo span { color: var(--main-color); }
+
+.navbar a {
+    font-size: 18px;
+    color: var(--text-color);
+    margin-left: 35px;
+    transition: .3s;}
+
+.navbar a:hover { color: var(--main-color); }
+
+.home {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 0 10%;
+}
+
+.home-content h3 { font-size: 32px; font-weight: 700; }
+.home-content h1 { font-size: 56px; font-weight: 700; margin: -3px 0; }
+.home-content span { color: var(--main-color); }
+.home-content p { font-size: 16px; margin-top: 20px; }
+
+.social-media a {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px; height: 40px;
+    background: transparent;
+    border: 2px solid var(--main-color);
+    border-radius: 50%;
+    font-size: 20px;color: var(--main-color);
+    margin: 30px 15px 30px 0;
+    transition: .5s ease;
+}
+
+.social-media a:hover {
+    background: var(--main-color);
+    color: var(--second-bg-color);
+    box-shadow: 0 0 20px var(--main-color);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background: var(--main-color);
+    border-radius: 40px;
+    box-shadow: 0 0 10px var(--main-color);
+    font-size: 16px;color: var(--second-bg-color);
+    letter-spacing: 1px;
+    font-weight: 600;
+    transition: .5s ease;
+}
+
+.btn:hover { box-shadow: none; transform: scale(1.05); }
+
+.home-img img {
+    width: 32vw;
+    height: 32vw;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid var(--main-color);
+    box-shadow: 0 0 50px var(--main-color);
+    animation: floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-20px); }
+    100% { transform: translateY(0); }
+}
+* تنسيق قسم المهارات بالكامل */
+.skills { 
+    background: #1f242d; 
+    padding: 10rem 9% 2rem;
+}
+
+.skills-row { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 5rem; 
+}
+
+.skills-column { 
+    flex: 1 1 40rem; 
+}
+
+.skills-column h3 { 
+    font-size: 2.5rem; 
+    margin: 0 0 1.5rem; 
+    color: #fff; 
+}
+
+.skills-box .skills-content { 
+    position: relative; 
+    border: .2rem solid #ff00ff; /* اللون البينك */
+    border-radius: .6rem; 
+    padding: .5rem 1.5rem; 
+}
+
+.progress { 
+    padding: 1rem 0; 
+}
+
+.progress h3 { 
+    font-size: 1.7rem; 
+    display: flex; 
+    justify-content: space-between; 
+}
+
+.progress h3 span { 
+    color: #ff00ff; 
+}
+
+.progress .bar { 
+    height: 2.5rem; 
+    border: .2rem solid #ff00ff; 
+    border-radius: .6rem; 
+    margin: 1rem 0; 
+    padding: .5rem;
+}
+
+.progress .bar span { 
+    display: block; 
+    height: 100%; 
+    background: #ff00ff; 
+    border-radius: .3rem; 
+}
+
+/* تحديد طول كل خط حسب النسبة */
+.skills-column:nth-child(1) .progress:nth-child(1) .bar span { width: 95%; }
+.skills-column:nth-child(1) .progress:nth-child(2) .bar span { width: 90%; }
+.skills-column:nth-child(1) .progress:nth-child(3) .bar span { width: 80%; }
+.skills-column:nth-child(1) .progress:nth-child(4) .bar span { width: 70%; }
+
+.skills-column:nth-child(2) .progress:nth-child(1) .bar span { width: 95%; }
+.skills-column:nth-child(2) .progress:nth-child(2) .bar span { width: 85%; }
+.skills-column:nth-child(2) .progress:nth-child(3) .bar span { width: 90%; }
